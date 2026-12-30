@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+<linearGradient id="glass" x1=".2" y1="0" x2=".72" y2="1"><stop stop-color="#42434b"/><stop offset=".44" stop-color="#14151b"/><stop offset=".78" stop-color="#060609"/><stop offset="1" stop-color="#242531"/></linearGradient>
+<linearGradient id="rim" x1=".05" y1=".1" x2=".93" y2=".92"><stop stop-color="#e9e9ee"/><stop offset=".43" stop-color="#555763"/><stop offset=".7" stop-color="#15161b"/><stop offset="1" stop-color="#a1a1b5"/></linearGradient>
+<linearGradient id="silver" x2=".8" y2=".9"><stop stop-color="#ffffff"/><stop offset=".58" stop-color="#dddfea"/><stop offset="1" stop-color="#989daf"/></linearGradient></defs>
+<rect x="5" y="5" width="246" height="246" rx="72" fill="url(#glass)" stroke="url(#rim)" stroke-width="6"/>
+<path d="M22 161 Q35 241 138 227 Q58 250 22 161" fill="#ffffff" opacity=".14"/>
+<path d="M130 42 A86 86 0 1 0 215 147 A77 77 0 0 1 130 42" fill="url(#silver)"/>
+<path d="M138 92V115M160 66V138M182 81V123M204 94V108" stroke="#f8f9ff" stroke-width="13" stroke-linecap="round"/>
+</svg>
